@@ -1,14 +1,29 @@
 # Company Intelligence — master index
 
 Schema version: 1
-Indexed reports: 0
-Unique companies: 0
-Last indexed report: None
-Last successful update (IST): None
+Indexed reports: 1
+Unique companies: 15
+Last indexed report: [2026-12-01_21-55-40_IST.md](reports/2026-12-01_21-55-40_IST.md)
+Last successful update (IST): 2026-12-01T21:55:40+05:30
 
 This is the persistent deduplication index, not a list of current job openings. Each row represents one unique employer, even if multiple roles or signals are found. A resurfaced company keeps its original key and first-seen date. Append new rows, update existing rows only for meaningful verified changes, and never remove historical keys. All dates use ISO format; use exact evidence and report links.
 
 | Canonical key | Company | Official website | First seen (IST) | Last seen (IST) | Latest category | Latest signal date | Latest signal source | First report | Latest report |
 |---|---|---|---|---|---|---|---|---|---|
+| themoondevs.com | TheMoonDevs | https://themoondevs.com/ | 2026-12-01 | 2026-12-01 | Active | 2026-11-30 | [Evidence](https://wellfound.com/jobs/5149754-software-developer-intern-ai-first-development) | [2026-12-01_21-55-40_IST.md](reports/2026-12-01_21-55-40_IST.md) | [2026-12-01_21-55-40_IST.md](reports/2026-12-01_21-55-40_IST.md) |
+| theinterviews.ai | TheInterviews | https://theinterviews.ai/ | 2026-12-01 | 2026-12-01 | Active | Unknown | [Evidence](https://www.theinterviews.ai/careers/software-engineering-intern-fullstack-india) | [2026-12-01_21-55-40_IST.md](reports/2026-12-01_21-55-40_IST.md) | [2026-12-01_21-55-40_IST.md](reports/2026-12-01_21-55-40_IST.md) |
+| curavolv.com | Curavolv | https://curavolv.com/ | 2026-12-01 | 2026-12-01 | Active | 2026-11-27 | [Evidence](https://api.unstop.com/internships/software-development-and-ai-engineering-internship-curavolv-1830198) | [2026-12-01_21-55-40_IST.md](reports/2026-12-01_21-55-40_IST.md) | [2026-12-01_21-55-40_IST.md](reports/2026-12-01_21-55-40_IST.md) |
+| tryelip.ai | Elip AI | https://tryelip.ai/ | 2026-12-01 | 2026-12-01 | Active | 2026-11-28 | [Evidence](https://in.linkedin.com/jobs/view/software-engineer-intern-6-months-ppo-at-elip-4495080985) | [2026-12-01_21-55-40_IST.md](reports/2026-12-01_21-55-40_IST.md) | [2026-12-01_21-55-40_IST.md](reports/2026-12-01_21-55-40_IST.md) |
+| cardboard.ai | Cardboard | https://cardboard.ai/ | 2026-12-01 | 2026-12-01 | Predictive | 2026-11-24 | [Evidence](https://epta.co/directory/cardboard) | [2026-12-01_21-55-40_IST.md](reports/2026-12-01_21-55-40_IST.md) | [2026-12-01_21-55-40_IST.md](reports/2026-12-01_21-55-40_IST.md) |
+| signoz.io | SigNoz | https://signoz.io/ | 2026-12-01 | 2026-12-01 | Strategic | 2026-11-30 | [Evidence](https://jobs.signalfire.com/companies/signoz/jobs/100981088-growth-engineer-open-source) | [2026-12-01_21-55-40_IST.md](reports/2026-12-01_21-55-40_IST.md) | [2026-12-01_21-55-40_IST.md](reports/2026-12-01_21-55-40_IST.md) |
+| disseqt.co | Disseqt AI | https://disseqt.co/ | 2026-12-01 | 2026-12-01 | Funding/accelerator | 2026-11-19 | [Evidence](https://greshamhouseventures.com/disseqt-ai-raises-8mn-to-build-the-ai-governance-and-assurance-layer-for-enterprise-ai-agents-and-workflows-in-a-round-led-by-gresham-house-ventures/) | [2026-12-01_21-55-40_IST.md](reports/2026-12-01_21-55-40_IST.md) | [2026-12-01_21-55-40_IST.md](reports/2026-12-01_21-55-40_IST.md) |
+| unsiloed.ai | Unsiloed AI | https://unsiloed.ai/ | 2026-12-01 | 2026-12-01 | Funding/accelerator | 2026-11-18 | [Evidence](https://techcrunch.com/2026/11/18/felicis-leads-7-5m-bet-on-unsiloed-ai-to-make-enterprise-documents-usable-by-ai-agents/) | [2026-12-01_21-55-40_IST.md](reports/2026-12-01_21-55-40_IST.md) | [2026-12-01_21-55-40_IST.md](reports/2026-12-01_21-55-40_IST.md) |
+| simplismart.ai | Simplismart | https://simplismart.ai/ | 2026-12-01 | 2026-12-01 | Funding/accelerator | 2026-10-27 | [Evidence](https://simplismart.ai/blog/nvidia-backs-our-14m-series-b) | [2026-12-01_21-55-40_IST.md](reports/2026-12-01_21-55-40_IST.md) | [2026-12-01_21-55-40_IST.md](reports/2026-12-01_21-55-40_IST.md) |
+| routerplus.com | RouterPlus | https://routerplus.com/ | 2026-12-01 | 2026-12-01 | Funding/accelerator | 2026-11-24 | [Evidence](https://routerplus.com/news/) | [2026-12-01_21-55-40_IST.md](reports/2026-12-01_21-55-40_IST.md) | [2026-12-01_21-55-40_IST.md](reports/2026-12-01_21-55-40_IST.md) |
+| tooljet.com | ToolJet | https://tooljet.com/ | 2026-12-01 | 2026-12-01 | Strategic | 2026-11-25 | [Evidence](https://github.com/advisories/GHSA-cwhr-v24q-635x) | [2026-12-01_21-55-40_IST.md](reports/2026-12-01_21-55-40_IST.md) | [2026-12-01_21-55-40_IST.md](reports/2026-12-01_21-55-40_IST.md) |
+| adalat.ai | Adalat AI | https://adalat.ai/ | 2026-12-01 | 2026-12-01 | Predictive | Unknown | [Evidence](https://www.ycombinator.com/companies/adalat-ai/jobs) | [2026-12-01_21-55-40_IST.md](reports/2026-12-01_21-55-40_IST.md) | [2026-12-01_21-55-40_IST.md](reports/2026-12-01_21-55-40_IST.md) |
+| firstwork.com | FirstWork | https://firstwork.com/ | 2026-12-01 | 2026-12-01 | Predictive | 2026-10-21 | [Evidence](https://www.ycombinator.com/companies/firstwork) | [2026-12-01_21-55-40_IST.md](reports/2026-12-01_21-55-40_IST.md) | [2026-12-01_21-55-40_IST.md](reports/2026-12-01_21-55-40_IST.md) |
+| lemonpeel.ai | Lemonpeel | https://lemonpeel.ai/ | 2026-12-01 | 2026-12-01 | Funding/accelerator | 2026-11-17 | [Evidence](https://www.makersnow.com/lemonpeel-raises-usd-1-million-to-build-ai-video-production-infrastructure-for-enterprises/) | [2026-12-01_21-55-40_IST.md](reports/2026-12-01_21-55-40_IST.md) | [2026-12-01_21-55-40_IST.md](reports/2026-12-01_21-55-40_IST.md) |
+| novu.co | Novu | https://novu.co/ | 2026-12-01 | 2026-12-01 | Strategic | 2026-11-24 | [Evidence](https://github.com/novuhq/novu/releases) | [2026-12-01_21-55-40_IST.md](reports/2026-12-01_21-55-40_IST.md) | [2026-12-01_21-55-40_IST.md](reports/2026-12-01_21-55-40_IST.md) |
 
-No companies indexed yet. The first successful discovery run will populate this table. The header counts and indexed report pointer must match persisted reports; reconcile against history if a write fails. Do not store private contact or outreach data here.
+First manual pilot indexed; research status partial, 15 qualifying new employers, 0 updates. Unknown signal dates intentionally not fabricated. Do not store private contact or outreach data here.
