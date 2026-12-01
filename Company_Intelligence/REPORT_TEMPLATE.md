@@ -27,7 +27,7 @@ Use actual values; unknown or not disclosed where appropriate. For unadvertised 
 - Dated evidence: fact, event date, publication date if different, exact source URL and verification date. Include relevant first-party evidence where available.
 - Inference: why the company may need engineering capacity; explicitly distinguish from an actual internship.
 - Technical match: factual skill/role overlap, not a personalized pitch or email draft.
-- Contacts: up to three verified public professionals, current title, profile/official team URL, source and relevance. Include appropriate explicitly published business/recruitment channels with provenance, never private or guessed addresses. If unavailable, state so.
+- Contacts: all qualified, verified public professionals discovered under CONTACTS.md, ranked by individual relevance score. Highlight the top three for review; do not truncate the remaining qualified list. Include a compact contact table with rank, name, current role/team, score, priority, reason, public professional profile or official team URL, evidence source and verification date. Include appropriate explicitly published business/recruitment channels with provenance, never private or guessed addresses. If unavailable, state so. Record contact count and coverage limitations.
 - Score components (alignment/demand/geography/feasibility/contact/recency), final score, priority and evidence confidence.
 - Missing/conflicting information and any urgency.
 

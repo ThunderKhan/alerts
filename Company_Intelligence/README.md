@@ -14,7 +14,8 @@ Deliver a ranked, sourced Markdown report with company details, public professio
 - [PROFILE.md](PROFILE.md): professional matching criteria.
 - [SOURCES.md](SOURCES.md): discovery channels and research rotation.
 - [SIGNALS.md](SIGNALS.md): evidence and inference rules.
-- [SCORING.md](SCORING.md): transparent ranking rubric.
+- [SCORING.md](SCORING.md): transparent company ranking rubric.
+- [CONTACTS.md](CONTACTS.md): uncapped, relevance-ranked professional contact discovery.
 - [REPORT_TEMPLATE.md](REPORT_TEMPLATE.md): output schema.
 - [master_list.md](master_list.md): persistent discovery index.
 - reports/: timestamped daily reports, created on the first successful research run.

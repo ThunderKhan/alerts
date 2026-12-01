@@ -13,6 +13,10 @@ Heuristic score out of 100, not a statistical probability of hiring, interview o
 
 Choose anchor values consistently; sum exactly. No discretionary bonus. Company size is a preference and mentorship indicator, not a proxy for funding. Use the latest qualifying evidence event, not the publication date of a repost.
 
+## Contact ranking
+
+Individual contact relevance is scored separately using CONTACTS.md. The company-level contact accessibility component remains capped at 10 and is not increased by raw contact count. A long list must not artificially improve company rank.
+
 ## Priorities
 
 - 85–100: P1 — review first.

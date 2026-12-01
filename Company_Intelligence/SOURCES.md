@@ -21,6 +21,10 @@ Starting points, not guarantees of current access or coverage. Verify URLs, avai
 - Regional: Indian startup hubs and university incubators, Singapore and other Asian accelerator portfolios, European and North American remote-friendly technical startups.
 - Larger companies: rotating official careers pages for technology, product, research, AI, fintech and infrastructure companies.
 
+## Contact discovery rotation
+
+For each qualified employer, follow CONTACTS.md and search official team/about/careers pages, public engineering blogs and author pages, professional profiles, public recruiting announcements and relevant conference speaker or maintainer pages. Use company + CTO, technical founder, engineering manager, team lead, technical recruiter, university recruiting, and target technical domain. Verify current employment and relevance; avoid private directories, inferred addresses, bulk extraction from restricted platforms and unrelated employees.
+
 ## Query patterns
 
 Use several variations and current date filters. Replace placeholders with actual dates, regions and technologies.
