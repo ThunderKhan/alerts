@@ -1,10 +1,10 @@
 # Company Intelligence — master index
 
 Schema version: 1
-Indexed reports: 2
-Unique companies: 38
-Last indexed report: [2026-12-01_22-07-24_IST.md](reports/2026-12-01_22-07-24_IST.md)
-Last successful update (IST): 2026-12-01T22:07:24+05:30
+Indexed reports: 3
+Unique companies: 46
+Last indexed report: [2026-12-02_10-07-54_IST.md](reports/2026-12-02_10-07-54_IST.md)
+Last successful update (IST): 2026-12-02T10:07:54+05:30
 
 This is the persistent deduplication index, not a list of current job openings. Each row represents one unique employer, even if multiple roles or signals are found. A resurfaced company keeps its original key and first-seen date. Append new rows, update existing rows only for meaningful verified changes, and never remove historical keys. All dates use ISO format; use exact evidence and report links.
 
@@ -48,5 +48,13 @@ This is the persistent deduplication index, not a list of current job openings. 
 | atrisa.ai | Atrisa | https://atrisa.ai/ | 2026-12-01 | 2026-12-01 | Predictive | Unknown | [Evidence](https://www.ycombinator.com/companies/atrisa/jobs/we9oeZy-founding-ai-ml-engineer) | [2026-12-01_22-07-24_IST.md](reports/2026-12-01_22-07-24_IST.md) | [2026-12-01_22-07-24_IST.md](reports/2026-12-01_22-07-24_IST.md) |
 | appsmith.com | Appsmith | https://www.appsmith.com/ | 2026-12-01 | 2026-12-01 | Strategic | 2026-11-29 | [Evidence](https://ossean.com/appsmithorg/appsmith) | [2026-12-01_22-07-24_IST.md](reports/2026-12-01_22-07-24_IST.md) | [2026-12-01_22-07-24_IST.md](reports/2026-12-01_22-07-24_IST.md) |
 | chatwoot.com | Chatwoot | https://www.chatwoot.com/ | 2026-12-01 | 2026-12-01 | Strategic | 2026-11-26 | [Evidence](https://www.chatwoot.com/changelog) | [2026-12-01_22-07-24_IST.md](reports/2026-12-01_22-07-24_IST.md) | [2026-12-01_22-07-24_IST.md](reports/2026-12-01_22-07-24_IST.md) |
+| othor.ai | Othor AI | https://othor.ai/ | 2026-12-02 | 2026-12-02 | Active | ~2026-11-30 | [Evidence](https://wellfound.com/jobs/5147777-open-source-community-developer-advocate-intern) | [2026-12-02_10-07-54_IST.md](reports/2026-12-02_10-07-54_IST.md) | [2026-12-02_10-07-54_IST.md](reports/2026-12-02_10-07-54_IST.md) |
+| rawatlabs.com | RawatLabs | https://rawatlabs.com/ | 2026-12-02 | 2026-12-02 | Active | Unknown | [Evidence](https://unstop.com/internships/software-engineering-product-internship-rawatlabs-tech-private-limited-1830667/amp) | [2026-12-02_10-07-54_IST.md](reports/2026-12-02_10-07-54_IST.md) | [2026-12-02_10-07-54_IST.md](reports/2026-12-02_10-07-54_IST.md) |
+| ixana.ai | Ixana | https://ixana.ai/ | 2026-12-02 | 2026-12-02 | Funding/accelerator | 2026-12-01 | [Evidence](https://entrepreneur.economictimes.indiatimes.com/amp/news/funding/ixana-raises-16-mn-funding-to-scale-wireless-chips-for-ai-wearables/136318762) | [2026-12-02_10-07-54_IST.md](reports/2026-12-02_10-07-54_IST.md) | [2026-12-02_10-07-54_IST.md](reports/2026-12-02_10-07-54_IST.md) |
+| xebo.ai | XEBO.ai | https://www.xebo.ai/ | 2026-12-02 | 2026-12-02 | Funding/accelerator | 2026-11-26 | [Evidence](https://www.xebo.ai/pr/xebo-ai-series-a-emirates-growth-fund) | [2026-12-02_10-07-54_IST.md](reports/2026-12-02_10-07-54_IST.md) | [2026-12-02_10-07-54_IST.md](reports/2026-12-02_10-07-54_IST.md) |
+| heyaway.ai | Away AI | https://www.heyaway.ai/ | 2026-12-02 | 2026-12-02 | Funding/accelerator | 2026-12-01 | [Evidence](https://entrackr.com/snippets/away-ai-raises-11-mn-seed-round-led-by-indiaquotient-12855630) | [2026-12-02_10-07-54_IST.md](reports/2026-12-02_10-07-54_IST.md) | [2026-12-02_10-07-54_IST.md](reports/2026-12-02_10-07-54_IST.md) |
+| visualdub.ai | NeuralGarage | https://visualdub.ai/ | 2026-12-02 | 2026-12-02 | Funding/accelerator | 2026-12-01 | [Evidence](https://economictimes.indiatimes.com/tech/funding/ai-startup-neuralgarage-raises-3-million-led-by-navam-capital/articleshow/136327660.cms) | [2026-12-02_10-07-54_IST.md](reports/2026-12-02_10-07-54_IST.md) | [2026-12-02_10-07-54_IST.md](reports/2026-12-02_10-07-54_IST.md) |
+| frappe.io | Frappe | https://frappe.io/ | 2026-12-02 | 2026-12-02 | Strategic | 2026-11-12 | [Evidence](https://github.com/frappe/builder/releases) | [2026-12-02_10-07-54_IST.md](reports/2026-12-02_10-07-54_IST.md) | [2026-12-02_10-07-54_IST.md](reports/2026-12-02_10-07-54_IST.md) |
+| tsenta.com | Tsenta | https://tsenta.com/ | 2026-12-02 | 2026-12-02 | Predictive | Unknown | [Evidence](https://www.ycombinator.com/companies/tsenta/jobs/hYAeFGp-founding-engineer) | [2026-12-02_10-07-54_IST.md](reports/2026-12-02_10-07-54_IST.md) | [2026-12-02_10-07-54_IST.md](reports/2026-12-02_10-07-54_IST.md) |
 
-Pilot #002 partial: 23 new qualified leads; 0 updates; total 38 unique companies. Unknown dates and approximate dates retained as such. Do not store private contact or outreach data here.
+Manual retry partial: 8 new employers; 0 updates; total 46. No private contact or outreach data.
