@@ -1,10 +1,10 @@
 # Company Intelligence — master index
 
 Schema version: 1
-Indexed reports: 3
-Unique companies: 46
-Last indexed report: [2026-12-02_10-07-54_IST.md](reports/2026-12-02_10-07-54_IST.md)
-Last successful update (IST): 2026-12-02T10:07:54+05:30
+Indexed reports: 4
+Unique companies: 62
+Last indexed report: [2026-12-04_01-34-37_IST.md](reports/2026-12-04_01-34-37_IST.md)
+Last successful update (IST): 2026-12-04T01:34:37+05:30
 
 This is the persistent deduplication index, not a list of current job openings. Each row represents one unique employer, even if multiple roles or signals are found. A resurfaced company keeps its original key and first-seen date. Append new rows, update existing rows only for meaningful verified changes, and never remove historical keys. All dates use ISO format; use exact evidence and report links.
 
@@ -56,5 +56,21 @@ This is the persistent deduplication index, not a list of current job openings. 
 | visualdub.ai | NeuralGarage | https://visualdub.ai/ | 2026-12-02 | 2026-12-02 | Funding/accelerator | 2026-12-01 | [Evidence](https://economictimes.indiatimes.com/tech/funding/ai-startup-neuralgarage-raises-3-million-led-by-navam-capital/articleshow/136327660.cms) | [2026-12-02_10-07-54_IST.md](reports/2026-12-02_10-07-54_IST.md) | [2026-12-02_10-07-54_IST.md](reports/2026-12-02_10-07-54_IST.md) |
 | frappe.io | Frappe | https://frappe.io/ | 2026-12-02 | 2026-12-02 | Strategic | 2026-11-12 | [Evidence](https://github.com/frappe/builder/releases) | [2026-12-02_10-07-54_IST.md](reports/2026-12-02_10-07-54_IST.md) | [2026-12-02_10-07-54_IST.md](reports/2026-12-02_10-07-54_IST.md) |
 | tsenta.com | Tsenta | https://tsenta.com/ | 2026-12-02 | 2026-12-02 | Predictive | Unknown | [Evidence](https://www.ycombinator.com/companies/tsenta/jobs/hYAeFGp-founding-engineer) | [2026-12-02_10-07-54_IST.md](reports/2026-12-02_10-07-54_IST.md) | [2026-12-02_10-07-54_IST.md](reports/2026-12-02_10-07-54_IST.md) |
+| interndoor.com | InternDoor | https://interndoor.com/ | 2026-12-04 | 2026-12-04 | Active | 2026-11-24 | [Evidence](https://www.rozgarjobs.in/job/interndoor-software-engineering-intern-361) | [2026-12-04_01-34-37_IST.md](reports/2026-12-04_01-34-37_IST.md) | [2026-12-04_01-34-37_IST.md](reports/2026-12-04_01-34-37_IST.md) |
+| bidovate.co | Bidovate | https://bidovate.co/ | 2026-12-04 | 2026-12-04 | Active | 2026-12-02 | [Evidence](https://getfirsthire.com/jobs/full-stack-engineering-intern-bidovate-0b1390f93ae038d605a2d6e49b8004a6ef444d8c49f54c22feb539273b730818) | [2026-12-04_01-34-37_IST.md](reports/2026-12-04_01-34-37_IST.md) | [2026-12-04_01-34-37_IST.md](reports/2026-12-04_01-34-37_IST.md) |
+| dreamteam.ai | Dreamteam | https://dreamteam.ai/ | 2026-12-04 | 2026-12-04 | Funding/accelerator | 2026-11-17 | [Evidence](https://www.dreamteam.ai/blog/introducing-dreamteam) | [2026-12-04_01-34-37_IST.md](reports/2026-12-04_01-34-37_IST.md) | [2026-12-04_01-34-37_IST.md](reports/2026-12-04_01-34-37_IST.md) |
+| sarvam.ai | Sarvam AI | https://sarvam.ai/ | 2026-12-04 | 2026-12-04 | Predictive | 2026-12-02 | [Evidence](https://www.sarvam.ai/blogs/causal-mxfp8-attention) | [2026-12-04_01-34-37_IST.md](reports/2026-12-04_01-34-37_IST.md) | [2026-12-04_01-34-37_IST.md](reports/2026-12-04_01-34-37_IST.md) |
+| lancedb.com | LanceDB | https://lancedb.com/ | 2026-12-04 | 2026-12-04 | Funding/accelerator | 2026-12-03 | [Evidence](https://github.com/lancedb/lancedb/releases/tag/v0.43.0-beta.3) | [2026-12-04_01-34-37_IST.md](reports/2026-12-04_01-34-37_IST.md) | [2026-12-04_01-34-37_IST.md](reports/2026-12-04_01-34-37_IST.md) |
+| pulumi.com | Pulumi | https://pulumi.com/ | 2026-12-04 | 2026-12-04 | Predictive | 2026-12-02 | [Evidence](https://github.com/pulumi/pulumi/releases/tag/v3.279.0) | [2026-12-04_01-34-37_IST.md](reports/2026-12-04_01-34-37_IST.md) | [2026-12-04_01-34-37_IST.md](reports/2026-12-04_01-34-37_IST.md) |
+| tigerdata.com | Tiger Data | https://tigerdata.com/ | 2026-12-04 | 2026-12-04 | Predictive | 2026-12-01 | [Evidence](https://github.com/timescale/timescaledb/releases/tag/2.32.2) | [2026-12-04_01-34-37_IST.md](reports/2026-12-04_01-34-37_IST.md) | [2026-12-04_01-34-37_IST.md](reports/2026-12-04_01-34-37_IST.md) |
+| zed.dev | Zed Industries | https://zed.dev/ | 2026-12-04 | 2026-12-04 | Strategic | 2026-12-02 | [Evidence](https://github.com/zed-industries/zed/releases/tag/v1.32.0-pre) | [2026-12-04_01-34-37_IST.md](reports/2026-12-04_01-34-37_IST.md) | [2026-12-04_01-34-37_IST.md](reports/2026-12-04_01-34-37_IST.md) |
+| boxes.dev | Boxes.dev | https://boxes.dev/ | 2026-12-04 | 2026-12-04 | Funding/accelerator | 2026-12-02 | [Evidence](https://boxes.dev/changelog) | [2026-12-04_01-34-37_IST.md](reports/2026-12-04_01-34-37_IST.md) | [2026-12-04_01-34-37_IST.md](reports/2026-12-04_01-34-37_IST.md) |
+| agentrelay.com | Agent Relay | https://agentrelay.com/ | 2026-12-04 | 2026-12-04 | Funding/accelerator | 2026-12-01 | [Evidence](https://github.com/AgentWorkforce/relay/releases/tag/v18.18.0) | [2026-12-04_01-34-37_IST.md](reports/2026-12-04_01-34-37_IST.md) | [2026-12-04_01-34-37_IST.md](reports/2026-12-04_01-34-37_IST.md) |
+| directus.com | Directus | https://directus.com/ | 2026-12-04 | 2026-12-04 | Predictive | 2026-11-18 | [Evidence](https://github.com/directus/directus/releases/tag/v12.7.0) | [2026-12-04_01-34-37_IST.md](reports/2026-12-04_01-34-37_IST.md) | [2026-12-04_01-34-37_IST.md](reports/2026-12-04_01-34-37_IST.md) |
+| superserve.ai | Superserve | https://superserve.ai/ | 2026-12-04 | 2026-12-04 | Funding/accelerator | 2026-11-25 | [Evidence](https://github.com/superserve-ai/superserve/releases/tag/cli-v2.6.0) | [2026-12-04_01-34-37_IST.md](reports/2026-12-04_01-34-37_IST.md) | [2026-12-04_01-34-37_IST.md](reports/2026-12-04_01-34-37_IST.md) |
+| meilisearch.com | Meilisearch | https://meilisearch.com/ | 2026-12-04 | 2026-12-04 | Strategic | 2026-11-30 | [Evidence](https://github.com/meilisearch/meilisearch/releases/tag/v1.59.0) | [2026-12-04_01-34-37_IST.md](reports/2026-12-04_01-34-37_IST.md) | [2026-12-04_01-34-37_IST.md](reports/2026-12-04_01-34-37_IST.md) |
+| caveman.so | Caveman | https://caveman.so/ | 2026-12-04 | 2026-12-04 | Funding/accelerator | 2026-11-30 | [Evidence](https://github.com/JuliusBrussee/caveman/releases/tag/v5.1.0) | [2026-12-04_01-34-37_IST.md](reports/2026-12-04_01-34-37_IST.md) | [2026-12-04_01-34-37_IST.md](reports/2026-12-04_01-34-37_IST.md) |
+| nocodb.com | NocoDB | https://nocodb.com/ | 2026-12-04 | 2026-12-04 | Strategic | 2026-11-26 | [Evidence](https://github.com/nocodb/nocodb/releases/tag/2026.11.0) | [2026-12-04_01-34-37_IST.md](reports/2026-12-04_01-34-37_IST.md) | [2026-12-04_01-34-37_IST.md](reports/2026-12-04_01-34-37_IST.md) |
+| lawvek.ai | Lawvek | https://lawvek.ai/ | 2026-12-04 | 2026-12-04 | Funding/accelerator | 2026-11-24 | [Evidence](https://entrepreneur.economictimes.indiatimes.com/news/funding/lawvek-raises-550k-pre-seed-funding-led-by-neon-fund/136124066) | [2026-12-04_01-34-37_IST.md](reports/2026-12-04_01-34-37_IST.md) | [2026-12-04_01-34-37_IST.md](reports/2026-12-04_01-34-37_IST.md) |
 
 Manual retry partial: 8 new employers; 0 updates; total 46. No private contact or outreach data.
