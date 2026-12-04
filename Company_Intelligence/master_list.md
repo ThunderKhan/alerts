@@ -1,10 +1,10 @@
 # Company Intelligence — master index
 
 Schema version: 1
-Indexed reports: 4
-Unique companies: 62
-Last indexed report: [2026-12-04_01-34-37_IST.md](reports/2026-12-04_01-34-37_IST.md)
-Last successful update (IST): 2026-12-04T01:34:37+05:30
+Indexed reports: 5
+Unique companies: 73
+Last indexed report: [2026-12-04_10-44-54_IST.md](reports/2026-12-04_10-44-54_IST.md)
+Last successful update (IST): 2026-12-04T10:44:54+05:30
 
 This is the persistent deduplication index, not a list of current job openings. Each row represents one unique employer, even if multiple roles or signals are found. A resurfaced company keeps its original key and first-seen date. Append new rows, update existing rows only for meaningful verified changes, and never remove historical keys. All dates use ISO format; use exact evidence and report links.
 
@@ -72,5 +72,16 @@ This is the persistent deduplication index, not a list of current job openings. 
 | caveman.so | Caveman | https://caveman.so/ | 2026-12-04 | 2026-12-04 | Funding/accelerator | 2026-11-30 | [Evidence](https://github.com/JuliusBrussee/caveman/releases/tag/v5.1.0) | [2026-12-04_01-34-37_IST.md](reports/2026-12-04_01-34-37_IST.md) | [2026-12-04_01-34-37_IST.md](reports/2026-12-04_01-34-37_IST.md) |
 | nocodb.com | NocoDB | https://nocodb.com/ | 2026-12-04 | 2026-12-04 | Strategic | 2026-11-26 | [Evidence](https://github.com/nocodb/nocodb/releases/tag/2026.11.0) | [2026-12-04_01-34-37_IST.md](reports/2026-12-04_01-34-37_IST.md) | [2026-12-04_01-34-37_IST.md](reports/2026-12-04_01-34-37_IST.md) |
 | lawvek.ai | Lawvek | https://lawvek.ai/ | 2026-12-04 | 2026-12-04 | Funding/accelerator | 2026-11-24 | [Evidence](https://entrepreneur.economictimes.indiatimes.com/news/funding/lawvek-raises-550k-pre-seed-funding-led-by-neon-fund/136124066) | [2026-12-04_01-34-37_IST.md](reports/2026-12-04_01-34-37_IST.md) | [2026-12-04_01-34-37_IST.md](reports/2026-12-04_01-34-37_IST.md) |
+| zebra.com | Zebra Technologies | https://zebra.com/ | 2026-12-04 | 2026-12-04 | Active | 2026-12-03 | [Evidence](https://zebra.wd501.myworkdayjobs.com/en-GB/Zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103480) | [2026-12-04_10-44-54_IST.md](reports/2026-12-04_10-44-54_IST.md) | [2026-12-04_10-44-54_IST.md](reports/2026-12-04_10-44-54_IST.md) |
+| grafana.com | Grafana Labs | https://grafana.com/ | 2026-12-04 | 2026-12-04 | Predictive | 2026-11-24 | [Evidence](https://github.com/grafana/grafana/releases/tag/v13.3.2) | [2026-12-04_10-44-54_IST.md](reports/2026-12-04_10-44-54_IST.md) | [2026-12-04_10-44-54_IST.md](reports/2026-12-04_10-44-54_IST.md) |
+| intromech@unstop | Intromech | Unknown | 2026-12-04 | 2026-12-04 | Active | 2026-11-29 | [Evidence](https://getfirsthire.com/jobs/software-development-engineer-internship-intromech-36ef2e79a8d7d9f5e46108db642b63ebd8a7505484f678e63e97ab8dd0772255) | [2026-12-04_10-44-54_IST.md](reports/2026-12-04_10-44-54_IST.md) | [2026-12-04_10-44-54_IST.md](reports/2026-12-04_10-44-54_IST.md) |
+| arize.com | Arize AI | https://arize.com/ | 2026-12-04 | 2026-12-04 | Predictive | 2026-11-26 | [Evidence](https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v22.1.0) | [2026-12-04_10-44-54_IST.md](reports/2026-12-04_10-44-54_IST.md) | [2026-12-04_10-44-54_IST.md](reports/2026-12-04_10-44-54_IST.md) |
+| alike.work | Alike | https://alike.work/ | 2026-12-04 | 2026-12-04 | Funding/accelerator | 2026-11-30 | [Evidence](https://www.publicnow.com/view/4585CCD95840431EAA5FC4F6AE9EFB1A1CA01F46) | [2026-12-04_10-44-54_IST.md](reports/2026-12-04_10-44-54_IST.md) | [2026-12-04_10-44-54_IST.md](reports/2026-12-04_10-44-54_IST.md) |
+| eternal.com | Eternal | https://eternal.com/ | 2026-12-04 | 2026-12-04 | Predictive | 2026-12-02 | [Evidence](https://www.ether.dev/blogs/introducing-ether/) | [2026-12-04_10-44-54_IST.md](reports/2026-12-04_10-44-54_IST.md) | [2026-12-04_10-44-54_IST.md](reports/2026-12-04_10-44-54_IST.md) |
+| clickhouse.com | ClickHouse (Langfuse team) | https://clickhouse.com/ | 2026-12-04 | 2026-12-04 | Strategic | 2026-12-03 | [Evidence](https://github.com/langfuse/langfuse/releases/tag/v4.93.0) | [2026-12-04_10-44-54_IST.md](reports/2026-12-04_10-44-54_IST.md) | [2026-12-04_10-44-54_IST.md](reports/2026-12-04_10-44-54_IST.md) |
+| prefect.io | Prefect | https://prefect.io/ | 2026-12-04 | 2026-12-04 | Strategic | 2026-12-03 | [Evidence](https://github.com/PrefectHQ/prefect/releases/tag/3.9.7.dev3) | [2026-12-04_10-44-54_IST.md](reports/2026-12-04_10-44-54_IST.md) | [2026-12-04_10-44-54_IST.md](reports/2026-12-04_10-44-54_IST.md) |
+| coder.com | Coder | https://coder.com/ | 2026-12-04 | 2026-12-04 | Strategic | 2026-12-01 | [Evidence](https://github.com/coder/coder/releases/tag/v2.40.0) | [2026-12-04_10-44-54_IST.md](reports/2026-12-04_10-44-54_IST.md) | [2026-12-04_10-44-54_IST.md](reports/2026-12-04_10-44-54_IST.md) |
+| herdr.dev | Herdr | https://herdr.dev/ | 2026-12-04 | 2026-12-04 | Funding/accelerator | 2026-12-03 | [Evidence](https://github.com/herdrdev/herdr-core/commit/53ff0d0af9cc5c3ddc8b9e91cd7342700b2896d2) | [2026-12-04_10-44-54_IST.md](reports/2026-12-04_10-44-54_IST.md) | [2026-12-04_10-44-54_IST.md](reports/2026-12-04_10-44-54_IST.md) |
+| ducklabs.com | DuckLabs | https://ducklabs.com/ | 2026-12-04 | 2026-12-04 | Strategic | 2026-11-20 | [Evidence](https://github.com/duckdb/duckdb/releases/tag/v2.0.1) | [2026-12-04_10-44-54_IST.md](reports/2026-12-04_10-44-54_IST.md) | [2026-12-04_10-44-54_IST.md](reports/2026-12-04_10-44-54_IST.md) |
 
 Manual retry partial: 8 new employers; 0 updates; total 46. No private contact or outreach data.
